@@ -1,4 +1,4 @@
-# code-smell-dojo
+# Tech-Review-Suite
 
 Banco de exámenes técnicos de **code review** y detección de _code smells_.  
 Cada examen es un proyecto pequeño y **funcional** que contiene problemas intencionales (variables sin usar, imports muertos, condicionales anidados, métodos no utilizados, alta complejidad cognitiva, entre otros) para evaluar el criterio técnico del candidato sin depender únicamente de escribir código desde cero.
@@ -10,7 +10,7 @@ Cada stack cuenta con 3 niveles de dificultad: **básico**, **intermedio** y **a
 - **Laravel** (PHP) — `exams/laravel/`
 - **NestJS** (TypeScript) — `exams/nestjs/`
 - **React** (TypeScript/JavaScript) — `exams/react/`
-- **Python** — `exams/python/`
+- **FastAPI** (Python) — `exams/python/`
 
 ## Estructura del repositorio
 
