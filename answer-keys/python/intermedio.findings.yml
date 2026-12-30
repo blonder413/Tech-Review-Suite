@@ -1,0 +1,10 @@
+exam: python-intermedio
+max_points: 0
+
+findings:
+  # - id: F-01
+  #   category: unused_import
+  #   file: ruta/al/archivo
+  #   line: 1
+  #   points: 1
+  #   description: "Import no utilizado."
